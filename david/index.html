@@ -127,6 +127,12 @@ body{font-family:var(--sans);background:#f0efeb;display:flex;justify-content:cen
 .qr-copy:hover{opacity:0.88}
 .qr-close{background:var(--surface);border:0.5px solid #e4e2dc;color:var(--text-secondary);font-weight:400}
 .qr-close:hover{border-color:#bbb}
+.lnk-podcast{min-height:56px;background:linear-gradient(110deg,#fffaf5,#fff0f1);border-color:#eccbcd}
+.lnk-podcast:hover{border-color:#b70e16}.lnk-podcast .lnk-arr{color:#a32029}
+.lnk-podcast .podcast-icon{color:#b70e16;border-color:#efd0d1}
+.lnk-podcast .lnk-sub{color:#65494d}
+.lnk-podcast:focus-visible{outline:2px solid #b70e16;outline-offset:3px}
+.about p + p{margin-top:.65rem}
 </style>
 </head>
 <body>
@@ -176,6 +182,12 @@ body{font-family:var(--sans);background:#f0efeb;display:flex;justify-content:cen
   <div class="connect">
     <div class="connect-label">Connect</div>
     <div class="links">
+      <a class="lnk lnk-podcast" href="/david/ed-answer-key/">
+        <span class="lnk-icon podcast-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3m-3 0h6"/></svg></span>
+        <div class="lnk-text"><div class="lnk-title">The Ed Answer Key</div><div class="lnk-sub">Listen, share, or suggest a guest</div></div>
+        <span class="lnk-arr" aria-hidden="true">›</span>
+      </a>
+
 
       <a class="lnk" href="https://www.linkedin.com/in/david-johnson-iii" target="_blank">
         <div class="lnk-icon teal">in</div>
@@ -210,7 +222,8 @@ body{font-family:var(--sans);background:#f0efeb;display:flex;justify-content:cen
   </div>
 
   <div class="about">
-    <p><strong>SageGap</strong> is a family-centered educational platform built on a simple conviction &mdash; families, not institutions, should own their child&rsquo;s longitudinal learning record. Built by a 16-year classroom educator. Designed for every family.</p>
+    <p><strong>About SageGap</strong><br>SageGap is building tools to help families carry a child&rsquo;s learning story from one teacher, school, or support team to the next. The Family Record is designed to keep what matters together: what&rsquo;s been tried, what helped, and what comes next. Families decide what to share and with whom.</p>
+    <p><strong>The Ed Answer Key</strong> is the conversation arm of SageGap, where families, educators, and community leaders make sense of the decisions that shape children&rsquo;s learning.</p>
   </div>
 
   <div class="foot">
