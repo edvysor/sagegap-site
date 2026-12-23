@@ -1,6 +1,6 @@
 /* Homepage shell only. Other SageGap routes, API/form requests and the Ed Answer Key app are not intercepted. */
-const CACHE='sagegap-home-shell-v1';
-const allowed=new Set(['/','/index.html','/manifest.webmanifest','/favicon-512x512.png','/sagegap-app/icon-192.png','/sagegap-app/icon-maskable-512.png','/sagegap-app/install.css','/sagegap-app/install.js']);
+const CACHE='sagegap-home-shell-v2';
+const allowed=new Set(['/','/index.html','/manifest.webmanifest','/favicon-512x512.png','/sagegap-app/icon-192.png','/sagegap-app/icon-maskable-512.png','/sagegap-app/icon-192-v2.png','/sagegap-app/icon-512-v2.png','/sagegap-app/icon-1024-v2.png','/sagegap-app/icon-maskable-512-v2.png','/sagegap-app/icon-maskable-1024-v2.png','/sagegap-app/icon-180-v2.png','/sagegap-app/install.css','/sagegap-app/install.js']);
 self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('sagegap-home-shell-')&&k!==CACHE).map(k=>caches.delete(k))))));
 self.addEventListener('fetch',e=>{
