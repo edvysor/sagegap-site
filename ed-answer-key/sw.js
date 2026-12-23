@@ -1,5 +1,5 @@
 /* Scope is exclusively /ed-answer-key/. Network-first keeps new episodes fresh. */
-const CACHE='eak-app-static-v1';
+const CACHE='eak-app-static-v2';
 self.addEventListener('install',event=>{event.waitUntil(self.skipWaiting());});
 self.addEventListener('activate',event=>event.waitUntil(
   caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('eak-app-static-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())
