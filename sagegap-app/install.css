@@ -1,0 +1,29 @@
+.sg-install{display:flex;align-items:center;gap:12px;padding:12px 13px;border-radius:18px;background:rgba(255,255,255,.78);border:1px solid rgba(10,10,13,.10);max-width:620px;box-shadow:0 9px 28px rgba(10,10,13,.045);margin:18px 0 0}
+.sg-install[hidden]{display:none}
+.sg-install-mark{width:46px;height:46px;flex:0 0 46px;border-radius:12px;object-fit:contain}
+.sg-install-copy{min-width:0;flex:1;line-height:1.25;display:grid;gap:4px}
+.sg-install-copy strong{font-size:.93rem;font-weight:800;letter-spacing:-.012em}
+.sg-install-copy span{font-size:.8rem;color:var(--muted)}
+.sg-install-button{min-height:44px;border:1px solid rgba(15,37,53,.22);padding:0 14px;border-radius:999px;background:rgba(232,243,238,.7);color:var(--navy);font-size:.85rem;font-weight:800;cursor:pointer;white-space:nowrap}
+.sg-install-button:hover{background:var(--teal-pale);border-color:var(--teal)}
+.sg-install-button:focus-visible,.sg-install-close:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.sg-install-dialog{border:1px solid rgba(10,10,13,.12);border-radius:26px;padding:0;background:var(--paper);color:var(--navy);width:min(490px,calc(100vw - 28px));max-height:calc(100dvh - 36px);overflow:auto;box-shadow:0 24px 85px rgba(10,10,13,.24)}
+.sg-install-dialog::backdrop{background:rgba(10,10,13,.58);backdrop-filter:blur(6px)}
+.sg-install-dialog-inner{position:relative;padding:28px;display:grid;gap:12px}
+.sg-install-close{position:absolute;right:14px;top:14px;border:1px solid var(--line);background:white;border-radius:50%;width:44px;height:44px;font-size:1.6rem;cursor:pointer;line-height:1}
+.sg-install-dialog-icon{border-radius:20px;box-shadow:0 10px 25px rgba(15,37,53,.08)}
+.sg-install-dialog h2{font-size:clamp(1.9rem,5.5vw,2.5rem);line-height:1;letter-spacing:-.05em;margin:4px 0}
+.sg-install-dialog p{margin:0;color:var(--muted)}
+.sg-install-steps{padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:16px;display:grid;gap:10px}
+.sg-install-steps strong{font-size:.94rem}
+.sg-install-steps ol{margin:0;padding-left:22px;font-size:.93rem;line-height:1.5}
+.sg-install-steps li+li{margin-top:6px}
+.sg-install-steps details{font-size:.87rem;border-top:1px solid var(--line);padding-top:7px}
+.sg-install-steps summary{cursor:pointer;font-weight:750}
+.sg-install-dialog-actions{display:flex;flex-wrap:wrap;gap:8px}
+.sg-install-dialog-actions button{flex:1}
+.sg-install-note{font-size:.83rem}
+.sg-install-note:empty{display:none}
+@media(max-width:520px){.sg-install{display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;margin:14px 0 0;padding:12px}.sg-install-button{grid-column:1/-1;width:100%;font-size:.91rem}.sg-install-copy span{font-size:.82rem}.sg-install-dialog-inner{padding:22px}}
+
+.sg-install-dialog h2{font-family:Lora,Georgia,serif}.sg-install-copy strong{color:var(--navy)}.sg-install-mark,.sg-install-dialog-icon{border-radius:50%;box-shadow:none}.sg-install-dialog .btn-primary{background:var(--navy);color:white}.sg-install-dialog .btn-ghost{background:rgba(255,255,255,.9);color:var(--navy)}
