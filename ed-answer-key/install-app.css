@@ -1,0 +1,27 @@
+.eak-install{display:flex;align-items:center;gap:12px;padding:12px 13px;border-radius:18px;background:rgba(255,255,255,.78);border:1px solid rgba(10,10,13,.10);max-width:620px;box-shadow:0 9px 28px rgba(10,10,13,.045);margin:-8px 0 22px}
+.eak-install[hidden]{display:none}
+.eak-install-mark{width:46px;height:46px;flex:0 0 46px;border-radius:12px;object-fit:contain}
+.eak-install-copy{min-width:0;flex:1;line-height:1.25;display:grid;gap:4px}
+.eak-install-copy strong{font-size:.93rem;font-weight:800;letter-spacing:-.012em}
+.eak-install-copy span{font-size:.8rem;color:var(--muted)}
+.eak-install-button{min-height:44px;border:1px solid rgba(237,28,36,.28);padding:0 14px;border-radius:999px;background:rgba(255,240,241,.65);color:var(--red-deep);font-size:.85rem;font-weight:800;cursor:pointer;white-space:nowrap}
+.eak-install-button:hover{background:var(--red-soft);border-color:var(--red)}
+.eak-install-button:focus-visible,.eak-install-close:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.eak-install-dialog{border:1px solid rgba(10,10,13,.12);border-radius:26px;padding:0;background:var(--paper);color:var(--ink);width:min(490px,calc(100vw - 28px));max-height:calc(100dvh - 36px);overflow:auto;box-shadow:0 24px 85px rgba(10,10,13,.24)}
+.eak-install-dialog::backdrop{background:rgba(10,10,13,.58);backdrop-filter:blur(6px)}
+.eak-install-dialog-inner{position:relative;padding:28px;display:grid;gap:12px}
+.eak-install-close{position:absolute;right:14px;top:14px;border:1px solid var(--line);background:white;border-radius:50%;width:44px;height:44px;font-size:1.6rem;cursor:pointer;line-height:1}
+.eak-install-dialog-icon{border-radius:20px;box-shadow:0 10px 25px rgba(237,28,36,.18)}
+.eak-install-dialog h2{font-size:clamp(1.9rem,5.5vw,2.5rem);line-height:1;letter-spacing:-.05em;margin:4px 0}
+.eak-install-dialog p{margin:0;color:var(--muted)}
+.eak-install-steps{padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:16px;display:grid;gap:10px}
+.eak-install-steps strong{font-size:.94rem}
+.eak-install-steps ol{margin:0;padding-left:22px;font-size:.93rem;line-height:1.5}
+.eak-install-steps li+li{margin-top:6px}
+.eak-install-steps details{font-size:.87rem;border-top:1px solid var(--line);padding-top:7px}
+.eak-install-steps summary{cursor:pointer;font-weight:750}
+.eak-install-dialog-actions{display:flex;flex-wrap:wrap;gap:8px}
+.eak-install-dialog-actions button{flex:1}
+.eak-install-note{font-size:.83rem}
+.eak-install-note:empty{display:none}
+@media(max-width:520px){.eak-install{display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;margin:0 0 20px;padding:12px}.eak-install-button{grid-column:1/-1;width:100%;font-size:.91rem}.eak-install-copy span{font-size:.82rem}.eak-install-dialog-inner{padding:22px}}
